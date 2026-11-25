@@ -80,13 +80,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [64X Bio Domain Security](https://apis.io/security/64x-bio/64x-bio-domain-security/)
+- [64x Bio Domain Security](https://apis.io/security/64x-bio/64x-bio-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [64X Bio Plans Pricing](https://apis.io/plans/64x-bio/64x-bio-plans-pricing/)
+- [64x Bio Plans Pricing](https://apis.io/plans/64x-bio/64x-bio-plans-pricing/)
 
 ## Where to find this API
 
@@ -100,16 +100,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.2** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -134,8 +134,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 10.9** — Health
+**Regulatory alignment 6.3** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/64x-bio/](https://apis.io/providers/64x-bio/).
 
